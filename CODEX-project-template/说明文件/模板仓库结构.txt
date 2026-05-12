@@ -1,0 +1,206 @@
+\# AI Project Template（多-Agent自动开发系统）
+
+\## 🧠 Overview
+
+这是一个用于 \*\*AI 多-Agent 自动协作开发\*\* 的项目模板。
+
+目标：
+
+> 构建一个“AI 自动推进项目”的开发系统（PM + Chief + Memory 闭环）
+
+
+
+\## 🧱 项目结构
+
+ai-project-template/
+
+├─ .codex/
+
+│ └─ agents/ # Agent 定义（执行层）
+
+│ ├─ chief-architect.toml
+
+│ ├─ backend-impl.toml
+
+│ ├─ frontend-impl.toml
+
+│ ├─ data-engineer.toml
+
+│ ├─ reviewer.toml
+
+│ └─ qa-debug.toml
+
+│
+
+├─ docs/ # 协作规则与模板（调度层）
+
+│ ├─ AGENTS.md
+
+│ ├─ WORKFLOW.md
+
+│ ├─ SYSTEM\_CONTEXT.template.md
+
+│ ├─ TASKS.template.md
+
+│ └─ PROMPTS.md
+
+│
+
+├─ project/ # 当前项目配置（核心层 ⭐）
+
+│ ├─ SYSTEM\_CONTEXT.md
+
+│ ├─ TASKS.md
+
+│ ├─ LOOP.md # 自动闭环规则 ⭐
+
+│ └─ memory/ # 项目长期记忆 ⭐
+
+│ ├─ decisions.md
+
+│ ├─ progress.md
+
+│ ├─ issues.md
+
+│ └─ tech-notes.md
+
+│
+
+├─ scripts/ # 初始化脚本
+
+│ ├─ init-project.bat
+
+│ └─ init-project.ps1
+
+│
+
+├─ README.md
+
+└─ .gitignore
+
+
+
+---
+
+
+
+\## 🔄 核心运行机制（自动闭环）
+
+
+
+系统运行在一个循环中：
+
+
+
+---
+
+
+
+\### 1️⃣ PM（任务生成）
+
+
+
+\- 生成 / 更新 `TASKS.md`
+
+\- 控制优先级
+
+\- 拆分需求
+
+
+
+---
+
+
+
+\### 2️⃣ Chief（调度）
+
+
+
+\- 拆分任务
+
+\- 分配 agent
+
+\- 控制架构一致性
+
+
+
+---
+
+
+
+\### 3️⃣ Agents（执行）
+
+
+
+\- backend / frontend / data 实现功能
+
+
+
+---
+
+
+
+\### 4️⃣ Reviewer（审查）
+
+
+
+\- 检查代码质量与架构一致性
+
+
+
+---
+
+
+
+\### 5️⃣ QA Debug（排查）
+
+
+
+\- 定位问题
+
+\- 提供修复路径
+
+
+
+---
+
+
+
+\### 6️⃣ Memory（记忆）
+
+
+
+记录：
+
+
+
+\- 决策（decisions.md）
+
+\- 进度（progress.md）
+
+\- 问题（issues.md）
+
+\- 技术规范（tech-notes.md）
+
+
+
+---
+
+
+
+\## 🚀 如何启动一个新项目
+
+
+
+---
+
+
+
+\### 方法一：使用脚本（推荐）
+
+
+
+```bash
+
+init-project my-project
+

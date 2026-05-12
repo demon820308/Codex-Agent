@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "step": null,
+  "agent": null,
+  "task_id": null,
+  "input": [],
+  "output": [],
+  "status": "pending",
+  "timestamp": null,
+  "next_step": null
+}

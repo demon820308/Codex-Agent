@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 font-sans antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+/* Markdown */
+.md-view {
+  @apply text-sm leading-relaxed text-slate-800;
+}
+.md-view h1 {
+  @apply text-xl font-semibold mt-4 mb-2 border-b border-slate-200 pb-1;
+}
+.md-view h2 {
+  @apply text-lg font-semibold mt-4 mb-2;
+}
+.md-view h3 {
+  @apply text-base font-semibold mt-3 mb-1;
+}
+.md-view p {
+  @apply my-2;
+}
+.md-view ul,
+.md-view ol {
+  @apply ml-6 my-2;
+}
+.md-view ul {
+  @apply list-disc;
+}
+.md-view ol {
+  @apply list-decimal;
+}
+.md-view code {
+  @apply bg-slate-100 text-brand-700 px-1 py-0.5 rounded font-mono text-[0.85em];
+}
+.md-view pre {
+  @apply bg-slate-900 text-slate-100 p-3 rounded my-2 overflow-x-auto text-xs;
+}
+.md-view pre code {
+  @apply bg-transparent text-slate-100 p-0;
+}
+.md-view blockquote {
+  @apply border-l-4 border-slate-300 pl-3 text-slate-600 my-2;
+}
+.md-view table {
+  @apply border-collapse my-2 text-xs;
+}
+.md-view th,
+.md-view td {
+  @apply border border-slate-200 px-2 py-1;
+}
+.md-view th {
+  @apply bg-slate-100 font-semibold;
+}
+.md-view a {
+  @apply text-brand-600 underline;
+}

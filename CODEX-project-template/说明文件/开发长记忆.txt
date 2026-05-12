@@ -1,0 +1,10 @@
+每一轮开发结束后，你说：
+请总结本轮开发，并更新：
+
+- project/memory/progress.md
+- project/memory/issues.md（如果有问题）
+- project/memory/decisions.md（如果有架构决策）
+- project/memory/tech-notes.md（如果有规范沉淀）
+
+下一轮开始前，你说：
+请先阅读 project/memory 中所有内容，再继续推进项目

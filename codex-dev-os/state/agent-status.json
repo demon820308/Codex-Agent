@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "updated_at": null,
+  "agents": {
+    "pm-agent":         { "state": "idle", "current_task": null, "last_action_at": null },
+    "chief-architect":  { "state": "idle", "current_task": null, "last_action_at": null },
+    "frontend-agent":   { "state": "idle", "current_task": null, "last_action_at": null },
+    "backend-agent":    { "state": "idle", "current_task": null, "last_action_at": null },
+    "integration-agent":{ "state": "idle", "current_task": null, "last_action_at": null },
+    "reviewer-agent":   { "state": "idle", "current_task": null, "last_action_at": null },
+    "qa-debug-agent":   { "state": "idle", "current_task": null, "last_action_at": null },
+    "context-scanner":  { "state": "idle", "current_task": null, "last_action_at": null }
+  }
+}

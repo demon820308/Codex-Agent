@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vite
+.env.local
+
+# Rust
+src-tauri/target
+src-tauri/Cargo.lock
+
+# IDE
+.vscode
+.idea
+*.iml
+.DS_Store
